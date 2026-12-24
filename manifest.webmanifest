@@ -1,0 +1,23 @@
+{
+ "name": "Clinic Companion",
+ "short_name": "Clinic",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f7fbfb",
+ "theme_color": "#42CAFD",
+ "icons": [
+  {
+   "src": "hub-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "hub-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ]
+}
